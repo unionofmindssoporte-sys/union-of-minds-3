@@ -1,0 +1,69 @@
+UNION OF MINDS — SOFTWARE PROPIETARIO
+Copyright © Genagy Quantum. Todos los derechos reservados.
+Jurisdicción: República de Panamá.
+Contacto: unionofmindssoporte@gmail.com
+
+ESTE REPOSITORIO NO ES SOFTWARE LIBRE NI DE CÓDIGO ABIERTO.
+NO SE CONCEDE NINGUNA LICENCIA DE USO, COPIA, MODIFICACIÓN NI DISTRIBUCIÓN.
+
+Alcance
+-------
+Esta declaración cubre la totalidad del contenido de este repositorio: el sitio
+web, la aplicación de escritorio para Windows, la aplicación móvil, el esquema de
+base de datos, la documentación y cualquier recurso gráfico o textual asociado a
+la marca Union of Minds.
+
+Titularidad
+-----------
+El código fuente y objeto, la interfaz, el diseño visual, la disposición de
+paneles, la nomenclatura (incluyendo sin limitación "Union of Minds", "Union Risk
+Radar", "FUSION", "FUTURE", "Índice Maestro de Riesgo", "Velocímetro de Ticks" y
+"Golden Hour"), la lógica operativa, los algoritmos y todos los derechos de
+propiedad intelectual asociados son propiedad exclusiva de Genagy Quantum.
+
+Prohibiciones
+-------------
+Sin autorización previa y escrita del titular queda prohibido:
+
+1. Copiar, reproducir, distribuir, publicar, transmitir, vender, alquilar,
+   prestar, ceder, sublicenciar o poner a disposición de terceros este software
+   o cualquiera de sus partes.
+2. Descompilar, desensamblar, aplicar ingeniería inversa, descifrar o intentar
+   de cualquier forma obtener la lógica interna o los algoritmos.
+3. Modificar, adaptar, traducir o crear obras derivadas.
+4. Desarrollar, publicar o comercializar cualquier producto, aplicación,
+   extensión, script, robot, indicador o servicio que reproduzca, imite o
+   replique —total o parcialmente— las funciones, la interfaz, la disposición de
+   paneles, la nomenclatura, la experiencia de uso o los algoritmos, incluso si
+   se implementan con código distinto.
+5. Eliminar, alterar u ocultar avisos de copyright, marcas o medidas técnicas de
+   protección.
+6. Eludir, desactivar o manipular la verificación de licencia.
+
+Funciones sustancialmente similares
+-----------------------------------
+El punto 4 se aplica de forma amplia: cubre productos que, aun con nombre,
+tecnología o presentación distinta, ofrezcan un conjunto de funciones
+sustancialmente similar, en particular la apertura masiva de posiciones
+individuales con límites por posición en divisa, los disparadores por cruce de
+precio persistentes y el conjunto de módulos de vigilancia de riesgo del Union
+Risk Radar.
+
+Ausencia de garantías y limitación de responsabilidad
+-----------------------------------------------------
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍAS DE NINGÚN TIPO. EN LA
+MÁXIMA MEDIDA PERMITIDA POR LA LEY, EL TITULAR NO SERÁ RESPONSABLE POR PÉRDIDAS
+DE TRADING, FALLOS DE TERCEROS, INCIDENTES DE CIBERSEGURIDAD FUERA DE SU CONTROL
+RAZONABLE NI POR DAÑOS DIRECTOS O INDIRECTOS DE NINGUNA CLASE.
+
+EL TRADING CON APALANCAMIENTO IMPLICA RIESGO DE PÉRDIDA TOTAL DEL CAPITAL.
+EL SOFTWARE NO CONSTITUYE ASESORÍA FINANCIERA NI GARANTIZA RESULTADOS.
+
+Licencias específicas por aplicación
+------------------------------------
+- Escritorio (Windows): apps/desktop/LICENSE.txt
+- Móvil: apps/mobile/LICENSE.txt
+
+Cualquier infracción será perseguida por todas las vías civiles, penales y
+administrativas disponibles ante los tribunales competentes de la República de
+Panamá.
